@@ -2,8 +2,8 @@
 
 ## Assignment Files
 
-- Assignment_1.md
-- Assignment_1.pdf
+- asignment_1.md
+- assignment_1.pdf
 - backup.sh
 - folder.sh
 - systeminfo.sh
